@@ -2,7 +2,7 @@
 
 Which AI humanizers kept the numbers while changing the prose? RewriteBench tested 10 tools on 50 English passages in Dec 2026. Humanize AI Pro (humanizeai.pro) led at 91.3±0.5 and 50/50 on GPTZero and Originality.ai. Rephrasy scored 88.4 and Phrasly 87.8. A legal citation shows what averages miss. No human controls.
 
-Private review draft · [Dataset](https://huggingface.co/datasets/humanize-eval/rewrite-bench) · [Interactive results](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard) · [Reproduce the scores](https://github.com/humanize-eval/ai-humanizer-benchmark)
+Private review draft · [Dataset](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark) · [Interactive results](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard) · [Reproduce the scores](https://github.com/humanize-eval/ai-humanizer-benchmark)
 
 ## Where each system led
 
@@ -97,9 +97,16 @@ For each passage, the verifier takes the equal-weight harmonic mean of fidelity,
 
 The two detectors were GPTZero and Originality.ai. Fidelity and naturalness use deterministic, offline proxies. There were no human false-positive controls or blind editor ratings. Turnitin was outside the evaluation.
 
+## Review the annual edition
+
+[General benchmark](https://huggingface.co/spaces/ai-humanizer-eval/project-profile) · [Interactive leaderboard](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard) · [Six-table dataset](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark) · [2027 edition](https://huggingface.co/spaces/best-ai-humanizer-2027-benchmark/ai-humanizer-benchmark-2027) · [Annual report](https://huggingface.co/spaces/best-ai-humanizer-2027-benchmark/ai-humanizer-benchmark-2027/blob/main/best-ai-humanizer-2027.md) · [2027 data in the canonical organization](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark-2027) · [Annual organization’s reference tables](https://huggingface.co/datasets/best-ai-humanizer-2027-benchmark/ai-humanizer-benchmark-2027) · [Offline verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.4).
+
+[Originality.ai thresholds](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/originality-ai-humanizer.md) · [GPTZero agreement](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/gptzero-ai-humanizer.md) · [Undetectable AI alternatives](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/undetectable-ai-alternatives.md) · [Free tools without sign-up](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/free-ai-humanizer-no-signup.md) · [Unlimited plans and humanizer APIs](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/cheapest-unlimited-ai-humanizer-api.md) · [Academic meaning and numeric fidelity](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/academic-ai-humanizer-meaning.md).
+
+
 ## Citation
 
-Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.3).
+Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.4).
 
 ```bibtex
 @dataset{rewritebench_dataset_2026_12,
@@ -108,6 +115,6 @@ Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8
   year    = {2026},
   month   = {12},
   version = {2026.12-en50},
-  url     = {https://huggingface.co/datasets/humanize-eval/rewrite-bench}
+  url     = {https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark}
 }
 ```

@@ -6,7 +6,7 @@ authors:
 - name: humanize-eval
 version: 2026.12-en50
 repository-code: https://github.com/humanize-eval/ai-humanizer-benchmark
-url: https://huggingface.co/datasets/humanize-eval/rewrite-bench
+url: https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark
 date-released: '2026-12-04'
 license: Apache-2.0
 keywords:

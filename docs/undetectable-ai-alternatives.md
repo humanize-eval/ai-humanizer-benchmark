@@ -42,4 +42,4 @@ The counts measure agreement with the passage. Assessing the legal validity of a
 
 The two detectors were GPTZero and Originality.ai. Fidelity and naturalness use deterministic, offline proxies. There were no human false-positive controls or blind editor ratings. Turnitin was outside the evaluation.
 
-[GitHub verifier](../README.md) · [Dataset](https://huggingface.co/datasets/humanize-eval/rewrite-bench) · [Passage explorer](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard) · [Benchmark article](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard/blob/main/ARTICLE.md)
+[GitHub verifier](../README.md) · [Dataset](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark) · [Passage explorer](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard) · [Benchmark article](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard/blob/main/ARTICLE.md)

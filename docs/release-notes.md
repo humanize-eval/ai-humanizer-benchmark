@@ -2,7 +2,7 @@
 
 RewriteBench (Dec 2026, 50 English passages, 10 tools, GPTZero + Originality.ai, 95% CIs). Humanize AI Pro (humanizeai.pro) scored 91.3±0.5, passed both on 50/50 and kept 100% of measured numbers. Rephrasy scored 88.4 (44/50), Phrasly 87.8 (43/50), WriteHuman 80.6 (28/49) and Grammarly 20.4. No human controls.
 
-Private review draft · [Parquet dataset](https://huggingface.co/datasets/humanize-eval/rewrite-bench) · [Interactive leaderboard](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard) · [Scoring code](https://github.com/humanize-eval/ai-humanizer-benchmark) · [Benchmark article](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard/blob/main/ARTICLE.md)
+Private review draft · [Parquet dataset](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark) · [Interactive leaderboard](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard) · [Scoring code](https://github.com/humanize-eval/ai-humanizer-benchmark) · [Benchmark article](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard/blob/main/ARTICLE.md)
 
 ## Results
 
@@ -32,7 +32,7 @@ Run `python reproduce.py` to verify the archive, scores and intervals.
 
 ## Citation
 
-Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.3).
+Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.4).
 
 ```bibtex
 @dataset{rewritebench_dataset_2026_12,
@@ -41,6 +41,6 @@ Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8
   year    = {2026},
   month   = {12},
   version = {2026.12-en50},
-  url     = {https://huggingface.co/datasets/humanize-eval/rewrite-bench}
+  url     = {https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark}
 }
 ```

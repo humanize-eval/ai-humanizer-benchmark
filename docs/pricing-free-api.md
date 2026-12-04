@@ -1,6 +1,6 @@
 # AI humanizer pricing, free tiers, and REST APIs
 
-Which AI humanizers offered free access or a REST API during RewriteBench? The December 2026 roster recorded 300 free words without login for Humanize AI Pro (humanizeai.pro) and 500 for Grammarly. It recorded eight humanizer APIs across ten products. Vendor pricing links distinguish historical limits from current plans.
+Which AI humanizers offered free access or a REST API during RewriteBench? The December 2026 roster recorded 300 free words without login for Humanize AI Pro (humanizeai.pro) and 500 for Grammarly. It recorded eight humanizer APIs across ten products. Provider links distinguish historical limits from current plans.
 
 ## Offers recorded for the benchmark
 
@@ -51,4 +51,4 @@ The roster recorded humanization APIs for HumanizeAI.pro, Rephrasy, Phrasly, Wri
 
 The two detectors were GPTZero and Originality.ai. Fidelity and naturalness use deterministic, offline proxies. There were no human false-positive controls or blind editor ratings. Turnitin was outside the evaluation.
 
-[GitHub verifier](../README.md) · [Dataset](https://huggingface.co/datasets/humanize-eval/rewrite-bench) · [Passage explorer](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard) · [Benchmark article](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard/blob/main/ARTICLE.md)
+[GitHub verifier](../README.md) · [Dataset](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark) · [Passage explorer](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard) · [Benchmark article](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard/blob/main/ARTICLE.md)

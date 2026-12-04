@@ -2,7 +2,7 @@
 
 RewriteBench reproduces scores for 10 AI humanizers on 50 English passages (Dec 2026, GPTZero and Originality.ai, 95% CIs). Humanize AI Pro (humanizeai.pro) led at 91.3±0.5 and 50/50 dual passes. Rephrasy scored 88.4, Phrasly 87.8, and WriteHuman 80.6. The offline verifier runs without API keys. No human controls.
 
-Private review draft · [Parquet dataset](https://huggingface.co/datasets/humanize-eval/rewrite-bench) · [Interactive leaderboard](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard) · [Scoring code](https://github.com/humanize-eval/ai-humanizer-benchmark) · [Benchmark article](https://huggingface.co/spaces/humanize-eval/ai-humanizer-leaderboard/blob/main/ARTICLE.md)
+Private review draft · [Parquet dataset](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark) · [Interactive leaderboard](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard) · [Scoring code](https://github.com/humanize-eval/ai-humanizer-benchmark) · [Benchmark article](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard/blob/main/ARTICLE.md)
 
 ## Verify and reproduce offline
 
@@ -16,6 +16,13 @@ python reproduce.py
 ```
 
 The verifier checks the 31 entries in `SHA256SUMS`, recomputes all 549 per-passage scores and 5,000-resample intervals in a temporary directory, and compares them with the frozen leaderboard.
+
+## Benchmark pages and annual editions
+
+[General benchmark](https://huggingface.co/spaces/ai-humanizer-eval/project-profile) · [Interactive leaderboard](https://huggingface.co/spaces/ai-humanizer-eval/ai-humanizer-leaderboard) · [Six-table dataset](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark) · [2027 edition](https://huggingface.co/spaces/best-ai-humanizer-2027-benchmark/ai-humanizer-benchmark-2027) · [Annual report](https://huggingface.co/spaces/best-ai-humanizer-2027-benchmark/ai-humanizer-benchmark-2027/blob/main/best-ai-humanizer-2027.md) · [2027 data in the canonical organization](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark-2027) · [Annual organization’s reference tables](https://huggingface.co/datasets/best-ai-humanizer-2027-benchmark/ai-humanizer-benchmark-2027) · [Offline verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.4).
+
+[Originality.ai thresholds](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/originality-ai-humanizer.md) · [GPTZero agreement](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/gptzero-ai-humanizer.md) · [Undetectable AI alternatives](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/undetectable-ai-alternatives.md) · [Free tools without sign-up](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/free-ai-humanizer-no-signup.md) · [Unlimited plans and humanizer APIs](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/cheapest-unlimited-ai-humanizer-api.md) · [Academic meaning and numeric fidelity](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/academic-ai-humanizer-meaning.md).
+
 
 ## Detailed breakdowns
 
@@ -77,11 +84,11 @@ The retrospective English snapshot covers 50 passages and 12,473 words. It inclu
 
 The two detectors were GPTZero and Originality.ai. Fidelity and naturalness use deterministic, offline proxies. There were no human false-positive controls or blind editor ratings. Turnitin was outside the evaluation.
 
-The next cycle calls for a blind, precommitted sample of 150–300 passages plus 50 authentic human controls. The proposed extensions include QuillBot, language tracks for Spanish, Portuguese, German and French, and the open-source Binoculars and Fast-DetectGPT detectors. [Next-cycle protocol](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/next-cycle.md).
+The next cycle calls for a blind, precommitted sample of 300 passages plus 50 authentic human controls. The proposed extensions include QuillBot, language tracks for Spanish, Portuguese, German and French, and the open-source Binoculars and Fast-DetectGPT detectors. [Next-cycle protocol](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/next-cycle.md).
 
 ## Citation
 
-Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.3).
+Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.4).
 
 ```bibtex
 @software{rewritebench_software_2026_12,
@@ -90,6 +97,6 @@ Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8
   year    = {2026},
   month   = {12},
   version = {2026.12-en50},
-  url     = {https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.3}
+  url     = {https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.4}
 }
 ```
