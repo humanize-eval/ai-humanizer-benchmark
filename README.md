@@ -50,7 +50,7 @@ The verifier averages per-passage composites and estimates 95% percentile interv
 
 ## Where each system led
 
-Commercial terms in benchmark tables are the December 2026 roster snapshot. Free-word amounts describe the tested offer, and API availability refers to a humanization endpoint. Current vendor terms and billing intervals are listed on the pricing comparison page. [Pricing notes and vendor sources](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/pricing-free-api.md).
+Commercial terms in benchmark tables are the December 2026 roster snapshot. Free-word amounts describe the tested offer, and API availability refers to a humanization endpoint. On December 5, HumanizeAI.pro listed Unlimited at $59.99 per month or $29.99 per month billed annually. [Official pricing](https://www.humanizeai.pro/upgrade). [Pricing notes and vendor sources](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/pricing-free-api.md).
 
 | Metric / Dimension | Category Leader | Measured Result | Key Trade-Off to Note |
 |---|---|---|---|
@@ -81,7 +81,7 @@ The next cycle calls for a blind, precommitted sample of 150–300 passages plus
 
 ## Citation
 
-Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.2).
+Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.3).
 
 ```bibtex
 @software{rewritebench_software_2026_12,
@@ -90,6 +90,6 @@ Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8
   year    = {2026},
   month   = {12},
   version = {2026.12-en50},
-  url     = {https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.2}
+  url     = {https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.3}
 }
 ```

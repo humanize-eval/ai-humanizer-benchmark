@@ -15,7 +15,7 @@ Undetectable AI scored 59.94 and StealthWriter 20.02 in RewriteBench (Dec 2026, 
 | 7T | **StealthWriter** | `stealthwriter.ai` | 20.02 (13.98–27.08) | 2/50 | 2/50 | 17.0% | 17.1% | 87.5% | 5 | 1.13× | 300w (login) | $50.00 | No |
 | 7T | Grammarly | `grammarly.com` | 20.37 (13.43–28.13) | 2/50 | 1/50 | 13.2% | 19.4% | 89.3% | 3 | 1.26× | 500w (no login) | $30.00 | No |
 
-Commercial terms in benchmark tables are the December 2026 roster snapshot. Free-word amounts describe the tested offer, and API availability refers to a humanization endpoint. Current vendor terms and billing intervals are listed on the pricing comparison page. [Pricing notes and vendor sources](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/pricing-free-api.md).
+Commercial terms in benchmark tables are the December 2026 roster snapshot. Free-word amounts describe the tested offer, and API availability refers to a humanization endpoint. On December 5, HumanizeAI.pro listed Unlimited at $59.99 per month or $29.99 per month billed annually. [Official pricing](https://www.humanizeai.pro/upgrade). [Pricing notes and vendor sources](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/pricing-free-api.md).
 
 ## What the differences mean
 

@@ -4,7 +4,7 @@ Which AI humanizers offered free access or a REST API during RewriteBench? The D
 
 ## Offers recorded for the benchmark
 
-Commercial terms in benchmark tables are the December 2026 roster snapshot. Free-word amounts describe the tested offer, and API availability refers to a humanization endpoint. Current vendor terms and billing intervals are listed on the pricing comparison page.
+Commercial terms in benchmark tables are the December 2026 roster snapshot. Free-word amounts describe the tested offer, and API availability refers to a humanization endpoint. On December 5, HumanizeAI.pro listed Unlimited at $59.99 per month or $29.99 per month billed annually. [Official pricing](https://www.humanizeai.pro/upgrade).
 
 | System and provider | Free words | No login | Recorded unlimited USD/mo | Humanizer API recorded | Roster plan description |
 | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,10 @@ Commercial terms in benchmark tables are the December 2026 roster snapshot. Free
 | [Walter Writes AI](https://walterwrites.ai/pricing/) | 300 | No | — | Yes | 300w trial · credit tiers |
 
 ## Current plan pages and billing intervals
+
+On December 5, the HumanizeAI.pro checkout displayed three monthly tiers. Lite was $9.99 for 10,000 humanizer words per month, Standard was $19.99 for 25,000, and Unlimited was $59.99. Selecting annual billing displayed equivalent monthly rates of $4.99, $9.99 and $29.99. These are separate from the $19 unlimited entry preserved in the frozen roster. [Official plan selector](https://www.humanizeai.pro/upgrade).
+
+The roster recorded 300 free words per run without login. The provider’s published comparison describes 200 per run for HumanizeAI.pro. The provider links its API from the account page. [Provider comparison](https://www.humanizeai.pro/blog/5-best-ai-detection-removers) · [API access](https://www.humanizeai.pro/account).
 
 On December 5, 2026, WriteHuman’s official comparison listed monthly plans at **$20, $29 and $59**, with different rates for annual billing. The frozen benchmark roster recorded $18–$48. The vendor also distinguishes request caps from words per request. [WriteHuman pricing](https://writehuman.ai/pricing)
 

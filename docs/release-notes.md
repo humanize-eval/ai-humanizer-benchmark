@@ -32,7 +32,7 @@ Run `python reproduce.py` to verify the archive, scores and intervals.
 
 ## Citation
 
-Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.2).
+Frozen corpus SHA-256: `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The fingerprint covers the archived `corpus.jsonl`, including its record metadata. [Versioned source and verifier](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/v2026.12-clean50-draft.3).
 
 ```bibtex
 @dataset{rewritebench_dataset_2026_12,

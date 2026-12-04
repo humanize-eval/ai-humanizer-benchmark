@@ -26,7 +26,7 @@ Grammarly produced 0.10 lexicon matches per 1,000 words and scored 97.86 on the 
 | Walter Writes AI | 0.96 | 95.21 | 86% | 1.37× | 0.509 | 0/10 | 19.11 | Credit tiers |
 | Raw AI (Baseline) | 0.61 | 95.25 | 100% | 1.00× | 0.373 | 0/10 | 3.54 | Baseline |
 
-Commercial terms in benchmark tables are the December 2026 roster snapshot. Free-word amounts describe the tested offer, and API availability refers to a humanization endpoint. Current vendor terms and billing intervals are listed on the pricing comparison page. [Pricing notes and vendor sources](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/pricing-free-api.md).
+Commercial terms in benchmark tables are the December 2026 roster snapshot. Free-word amounts describe the tested offer, and API availability refers to a humanization endpoint. On December 5, HumanizeAI.pro listed Unlimited at $59.99 per month or $29.99 per month billed annually. [Official pricing](https://www.humanizeai.pro/upgrade). [Pricing notes and vendor sources](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/pricing-free-api.md).
 
 The style metrics describe the text. This experiment did not measure search rankings or reader engagement on LinkedIn.
 
