@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "description": "High-frequency LLM stylistic clichés ('AI-isms') across EN, ES, PT, DE, and FR for deterministic lexical naturalness auditing.",
+  "en": [
+    "delve", "delves", "delving", "tapestry", "testament", "underscore", "underscores", "underscoring",
+    "in today's fast-paced", "ever-evolving", "fast-paced world", "digital landscape", "evolving landscape",
+    "pivotal role", "crucial role", "vital role", "paramount", "it is worth noting", "it's worth noting",
+    "it is important to note", "in conclusion", "to summarize", "multifaceted", "holistic approach",
+    "leverage", "leveraging", "seamless", "seamlessly", "game-changer", "game changer", "revolutionize",
+    "revolutionizing", "foster", "fostering", "embark on", "unlock the potential", "unlocking",
+    "realm of", "beacon of", "symphony of", "nuanced", "intricate", "meticulous", "meticulously",
+    "furthermore", "moreover", "additionally", "consequently", "notably", "undoubtedly", "indispensable",
+    "comprehensive guide", "at the end of the day", "stands as a", "serves as a", "pave the way",
+    "shed light on", "bridge the gap", "double-edged sword", "a myriad of", "plethora of",
+    "not only", "navigate the complexities", "harness the power", "robust", "cutting-edge",
+    "state-of-the-art", "elevate", "streamline", "spearhead", "groundbreaking", "transformative",
+    "unparalleled", "resonate", "resonates", "dive deep", "deep dive", "let's explore",
+    "in an era where", "in the realm of", "poised to", "catalyst for", "cornerstone of",
+    "testament to", "boasts", "myriad", "plethora", "ever-changing"
+  ],
+  "es": [
+    "en el mundo actual", "en constante evolución", "panorama digital", "papel crucial", "papel fundamental",
+    "cabe destacar", "es importante señalar", "vale la pena mencionar", "en conclusión", "en resumen",
+    "enfoque integral", "sin precedentes", "piedra angular", "desentrañar", "profundizar en",
+    "tapiz", "testimonio de", "subraya la importancia", "sin fisuras", "revolucionar",
+    "aprovechar al máximo", "fomentar", "multifacético", "matizado", "además", "asimismo",
+    "por consiguiente", "sin lugar a dudas", "indispensable", "de vanguardia", "catalizador"
+  ],
+  "pt": [
+    "no mundo atual", "em constante evolução", "cenário digital", "papel crucial", "papel fundamental",
+    "vale ressaltar", "é importante notar", "cabe destacar", "em conclusão", "em suma",
+    "abordagem holística", "sem precedentes", "pedra angular", "mergulhar fundo", "explorar a fundo",
+    "tapeçaria", "testemunho de", "ressalta a importância", "perfeitamente integrado", "revolucionar",
+    "alavancar", "fomentar", "multifacetado", "além disso", "ademais", "portanto",
+    "sem dúvida", "indispensável", "de ponta", "transformador", "catalisador"
+  ],
+  "de": [
+    "in der heutigen schnelllebigen", "sich ständig weiterentwickelnd", "digitale landschaft",
+    "entscheidende rolle", "zentrale rolle", "es ist erwähnenswert", "es ist wichtig zu beachten",
+    "zusammenfassend lässt sich sagen", "abschließend", "ganzheitlicher ansatz", "beispiellos",
+    "grundpfeiler", "eckpfeiler", "tief eintauchen", "unterstreicht die bedeutung", "nahtlos",
+    "revolutionieren", "vielschichtig", "darüber hinaus", "ferner", "zweifellos", "unverzichtbar",
+    "wegweisend", "katalysator", "facettenreich"
+  ],
+  "fr": [
+    "dans le monde actuel", "en constante évolution", "paysage numérique", "rôle crucial",
+    "rôle essentiel", "il convient de noter", "il est important de souligner", "en conclusion",
+    "en résumé", "approche holistique", "sans précédent", "pierre angulaire", "plonger dans",
+    "tapisserie", "témoignage de", "souligne l'importance", "de manière fluide", "révolutionner",
+    "tirer parti", "favoriser", "multifacette", "nuancé", "de plus", "en outre",
+    "par conséquent", "sans aucun doute", "indispensable", "à la pointe", "catalyseur"
+  ]
+}

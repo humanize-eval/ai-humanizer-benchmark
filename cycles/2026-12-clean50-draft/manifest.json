@@ -1,0 +1,21 @@
+{
+  "cycle_id": "2026-12-clean50-draft",
+  "dataset_policy": "retrospective draft",
+  "frozen_utc": "2026-12-04T20:40:48Z",
+  "total_docs": 50,
+  "ai_docs": 50,
+  "human_controls": 0,
+  "by_domain": {
+    "creative": 2,
+    "educational": 1,
+    "academic": 30,
+    "technical": 3,
+    "essay": 10,
+    "professional": 4
+  },
+  "by_language": {
+    "en": 50
+  },
+  "corpus_sha256": "d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342",
+  "total_ai_words": 12473
+}

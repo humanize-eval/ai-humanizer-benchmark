@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "notes": "Verified tool roster & execution metadata. Update pricing/free-tier facts each monthly cycle before publishing.",
+  "tools": [
+    {
+      "tool_id": "humanizeai_pro",
+      "display_name": "HumanizeAI.pro",
+      "domain": "humanizeai.pro",
+      "category": "commercial",
+      "runner": "direct_api",
+      "api_url": "https://api.humanizeai.pro/v1/humanize",
+      "default_mode": "balanced",
+      "default_style": "standard",
+      "multilang": true,
+      "free_words_per_run": 300,
+      "no_login_free": true,
+      "monthly_unlimited_usd": 19.0,
+      "price_label": "300w free (no login) · $19/mo unlim",
+      "has_rest_api": true,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "Uses account word balance; returns 429 quota_exceeded when exhausted. Supports mode=quality|balanced|bypass, style=standard|academic|..., ultra=true|false."
+    },
+    {
+      "tool_id": "grammarly",
+      "display_name": "Grammarly AI Humanizer",
+      "domain": "grammarly.com",
+      "category": "commercial",
+      "runner": "ec2_browser",
+      "ec2_tool": "grammarly",
+      "default_mode": "default",
+      "free_words_per_run": 500,
+      "no_login_free": true,
+      "monthly_unlimited_usd": 30.0,
+      "price_label": "Free web tool · $30/mo Pro",
+      "has_rest_api": false,
+      "languages": [
+        "en"
+      ],
+      "cost_warning": "Rate limit after ~40-80 texts; auto-stops. Re-run after 30-60 min."
+    },
+    {
+      "tool_id": "undetectable",
+      "display_name": "Undetectable AI",
+      "domain": "undetectable.ai",
+      "category": "commercial",
+      "runner": "ec2_api",
+      "ec2_tool": "undetectable",
+      "default_mode": "v11sr",
+      "non_english_mode": "v2",
+      "free_words_per_run": 250,
+      "no_login_free": false,
+      "monthly_unlimited_usd": null,
+      "price_label": "250w trial · $19/mo (15k w)",
+      "has_rest_api": true,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "Use --opt model=v11sr for English and --opt model=v2 for non-English!"
+    },
+    {
+      "tool_id": "writehuman",
+      "display_name": "WriteHuman",
+      "domain": "writehuman.ai",
+      "category": "commercial",
+      "runner": "ec2_api",
+      "ec2_tool": "writehuman",
+      "default_mode": "standard",
+      "free_words_per_run": 200,
+      "no_login_free": false,
+      "monthly_unlimited_usd": 48.0,
+      "price_label": "3x 200w free · $18-$48/mo",
+      "has_rest_api": true,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "Optional --opt enhanced=true for enhanced model."
+    },
+    {
+      "tool_id": "walter",
+      "display_name": "Walter Writes AI",
+      "domain": "walterwrites.ai",
+      "category": "commercial",
+      "runner": "ec2_api",
+      "ec2_tool": "walter",
+      "default_mode": "default",
+      "free_words_per_run": 300,
+      "no_login_free": false,
+      "monthly_unlimited_usd": null,
+      "price_label": "300w trial · credit tiers",
+      "has_rest_api": true,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "50-2,000 words per text."
+    },
+    {
+      "tool_id": "phrasly",
+      "display_name": "Phrasly",
+      "domain": "phrasly.ai",
+      "category": "commercial",
+      "runner": "ec2_api",
+      "ec2_tool": "phrasly",
+      "default_mode": "standard",
+      "free_words_per_run": 550,
+      "no_login_free": false,
+      "monthly_unlimited_usd": 19.99,
+      "price_label": "550w free · $19.99/mo unlim",
+      "has_rest_api": true,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "Modes ignored on current EC2 plan (no Ultra)."
+    },
+    {
+      "tool_id": "stealthwriter",
+      "display_name": "StealthWriter",
+      "domain": "stealthwriter.ai",
+      "category": "commercial",
+      "runner": "ec2_browser",
+      "ec2_tool": "stealthwriter",
+      "default_mode": "ghost-5.2-pro-L8",
+      "free_words_per_run": 300,
+      "no_login_free": false,
+      "monthly_unlimited_usd": 50.0,
+      "price_label": "300w free · $20-$50/mo",
+      "has_rest_api": false,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "Free plan limit: 150 texts/day (resets midnight; track meta.humanizations_left)."
+    },
+    {
+      "tool_id": "stealthgpt",
+      "display_name": "StealthGPT",
+      "domain": "stealthgpt.ai",
+      "category": "commercial",
+      "runner": "ec2_api",
+      "ec2_tool": "stealthgpt",
+      "default_mode": "standard",
+      "free_words_per_run": 0,
+      "no_login_free": false,
+      "monthly_unlimited_usd": 32.0,
+      "price_label": "Paid · $24.99-$32/mo",
+      "has_rest_api": true,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "HIGH COST WARNING: PAYG enabled! Default model=super uses ~6x word credits. Always check --balance and confirm before large runs; --opt model=standard is cheaper."
+    },
+    {
+      "tool_id": "hix",
+      "display_name": "HIX Bypass",
+      "domain": "hix.ai",
+      "category": "commercial",
+      "runner": "ec2_api",
+      "ec2_tool": "hix",
+      "default_mode": "Latest",
+      "free_words_per_run": 125,
+      "no_login_free": false,
+      "monthly_unlimited_usd": 59.99,
+      "price_label": "125w trial · $14.99-$59.99/mo",
+      "has_rest_api": true,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "HIGH COST WARNING: mode=Latest uses ~4x word credits. Check --balance first. Inspect meta.bypass_failed outputs for word salad."
+    },
+    {
+      "tool_id": "rephrasy",
+      "display_name": "Rephrasy",
+      "domain": "rephrasy.ai",
+      "category": "commercial",
+      "runner": "ec2_api",
+      "ec2_tool": "rephrasy",
+      "default_mode": "superstealth",
+      "free_words_per_run": 0,
+      "no_login_free": false,
+      "monthly_unlimited_usd": null,
+      "price_label": "API credits · $15+/mo",
+      "has_rest_api": true,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": "Supports --opt model=superstealth | v4 | ft_clean-v3 | seo."
+    },
+    {
+      "tool_id": "raw_ai",
+      "display_name": "Raw AI (Baseline)",
+      "domain": "",
+      "category": "baseline",
+      "runner": "builtin",
+      "default_mode": "unmodified",
+      "free_words_per_run": null,
+      "no_login_free": true,
+      "monthly_unlimited_usd": 0.0,
+      "price_label": "Baseline (unmodified LLM)",
+      "has_rest_api": false,
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "cost_warning": null
+    }
+  ]
+}
