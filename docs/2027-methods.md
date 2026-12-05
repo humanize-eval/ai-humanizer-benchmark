@@ -1,23 +1,37 @@
-# How RewriteBench scores the 2027 AI humanizer benchmark
+# How RewriteBench scores the 2027 AI Humanizer Benchmark
 
-The comparison covers 10 humanizers and an unmodified-text reference on 50 English passages. Each tool receives the same inputs. The edition record identifies each system and its intended configuration.
+The measured run uses scorer 1.0 in `lite` mode. The scoring timestamp is `2026-12-04T20:42:27Z`. The 2027 edition links directly to these measured records.
 
-## Composite score
+## Passages, coverage and interpretation
 
-For each passage, the verifier combines fidelity, naturalness, and detector response with an equal-weight harmonic mean. It applies the recorded stability and integrity penalties before averaging over scored passages. Fidelity and naturalness are automated measures. Passage-level checks provide the context for changes in meaning, citations and numbers.
+The files contain 10 humanizers, 50 source passages and 499 scored rewrites. The 50 unmodified passages bring the total to **549 scored observations** and **1,098 usable detector readings**. The corpus contains 12,473 English words across academic (30), essay (10), professional (4), technical (3), creative (2), educational (1). The observed rates and intervals describe the selected passages. A detector reading is a response to a specific text. The run included no human-written control passages, so it cannot estimate a false-positive rate on human writing. [Scoring methods](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/docs/2027-methods.md) · [Run record](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark-2027/blob/main/edition-2027.json)
 
-## Detector thresholds and coverage
+## How the composite and tied ranks work
 
-GPTZero and Originality.ai return separate probabilities for a rewrite. A pass at 0.50 requires both values to reach 0.50 on that same text. A strict pass uses 0.90 on both. An output with probabilities 0.95 and 0.72 clears only the first threshold.
+The verifier computes the harmonic mean of fidelity, naturalness, and detector response for each passage, subtracts its recorded stability and integrity penalties, and averages the passage scores for each tool. A low value on any pillar can pull the composite down. Combining the three displayed tool averages produces a different calculation.
 
-Each pass fraction uses the number of rewrites with two usable detector readings. Coverage records the number of planned and scored passages separately. Missing readings stay missing. A detector probability measures the response of a particular detector to a particular text.
+The 95% intervals come from 5,000 passage resamples. For systems with at least five shared passages, the published tie rule also checks overlap and paired resampling. A small gap between displayed means can therefore coexist with a shared rank. [Scorer and tie rule](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/hbench/scoring.py)
 
-## Uncertainty and comparisons
+## What changes at the stricter detector threshold?
 
-The scorer resamples passages 5,000 times to estimate a 95% percentile interval for each tool’s mean composite. For a head-to-head comparison, use the passages both tools returned and calculate the difference on each pair. Keep the number of shared passages beside the result. The rank labels preserve ties assigned by the scorer.
+Passage `syn-0435` received 0.6756 from GPTZero and 0.9300 from Originality.ai for HumanizeAI.pro. Both readings clear 0.50. At least one falls below 0.90, so the rewrite contributes one standard pass and zero strict passes. Looking at a detector average alone would conceal that difference. [GPTZero reading](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/v2026.12-clean50-draft.4/cycles/2026-12-clean50-draft/scores/detectors.jsonl#L245) · [Originality.ai reading](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/v2026.12-clean50-draft.4/cycles/2026-12-clean50-draft/scores/detectors.jsonl#L246)
 
-## Reproducing a result
+## What changes if detector scores carry no weight?
 
-Use the cycle identifier, scoring timestamp, corpus checksum, tool mode and detector records that accompany a scored run. Join observations by tool and passage, and retain the detector name when pivoting readings. Read the unchanged source next to a rewrite before interpreting an unusually high or low fidelity score.
+Recalculating each passage with only fidelity and naturalness puts **Grammarly AI Humanizer first at 90.35**, followed by StealthWriter at 89.76. HumanizeAI.pro scores 88.31 under that rule. This calculation uses the two-pillar harmonic mean and the same recorded penalties. It answers an editing question. The official leaderboard uses all three pillars.
 
-[Edition record](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/editions/2027.json) · [Scoring code](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/main/hbench) · [2027 dataset](https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark-2027)
+## Reproduce the scores in Python
+
+The run record identifies `2026-12-clean50-draft`, scorer 1.0, and the recorded UTC scoring date 2026-12-04. Verify the corpus against SHA-256 `d51ace9a386f3d8c06b8120eeb5f705478c87456015bc720f72e08b8e1211342`. The frozen score and detector files use the same tool and passage keys.
+
+With Python 3.11 or newer, the tagged verifier rebuilds each passage result offline and checks the leaderboard. A successful run reports 50 passages, 549 score rows and 11 leaderboard entries.
+
+```sh
+git clone https://github.com/humanize-eval/ai-humanizer-benchmark.git
+cd ai-humanizer-benchmark
+git checkout v2026.12-clean50-draft.4
+python -m pip install -r requirements.txt
+python reproduce.py
+```
+
+[Edition record](https://github.com/humanize-eval/ai-humanizer-benchmark/blob/main/editions/2027.json) · [Scoring code](https://github.com/humanize-eval/ai-humanizer-benchmark/tree/main/hbench)
