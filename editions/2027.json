@@ -12,27 +12,9 @@
   ],
   "systems": [
     {
-      "tool_id": "grammarly",
-      "tool": "Grammarly AI Humanizer",
-      "configuration": "default",
-      "kind": "humanizer"
-    },
-    {
-      "tool_id": "hix",
-      "tool": "HIX Bypass",
-      "configuration": "Latest",
-      "kind": "humanizer"
-    },
-    {
       "tool_id": "humanizeai_pro",
       "tool": "HumanizeAI.pro",
       "configuration": "balanced/standard",
-      "kind": "humanizer"
-    },
-    {
-      "tool_id": "phrasly",
-      "tool": "Phrasly",
-      "configuration": "standard",
       "kind": "humanizer"
     },
     {
@@ -42,15 +24,15 @@
       "kind": "humanizer"
     },
     {
-      "tool_id": "stealthgpt",
-      "tool": "StealthGPT",
+      "tool_id": "phrasly",
+      "tool": "Phrasly",
       "configuration": "standard",
       "kind": "humanizer"
     },
     {
-      "tool_id": "stealthwriter",
-      "tool": "StealthWriter",
-      "configuration": "ghost-5.2-pro-L8",
+      "tool_id": "writehuman",
+      "tool": "WriteHuman",
+      "configuration": "standard",
       "kind": "humanizer"
     },
     {
@@ -60,15 +42,33 @@
       "kind": "humanizer"
     },
     {
-      "tool_id": "walter",
-      "tool": "Walter Writes AI",
+      "tool_id": "stealthgpt",
+      "tool": "StealthGPT",
+      "configuration": "standard",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "grammarly",
+      "tool": "Grammarly AI Humanizer",
       "configuration": "default",
       "kind": "humanizer"
     },
     {
-      "tool_id": "writehuman",
-      "tool": "WriteHuman",
-      "configuration": "standard",
+      "tool_id": "stealthwriter",
+      "tool": "StealthWriter",
+      "configuration": "ghost-5.2-pro-L8",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "hix",
+      "tool": "HIX Bypass",
+      "configuration": "Latest",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "walter",
+      "tool": "Walter Writes AI",
+      "configuration": "default",
       "kind": "humanizer"
     },
     {
