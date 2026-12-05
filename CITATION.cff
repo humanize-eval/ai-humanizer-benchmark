@@ -1,13 +1,11 @@
 cff-version: 1.2.0
-message: Please cite this version when using the benchmark, data, or verifier.
-title: RewriteBench — AI Text Humanizer Benchmark and Offline Verifier (December 2026)
+message: Cite the edition and the specific scoring run when reporting results.
+title: RewriteBench · AI Humanizer Benchmark
 type: software
 authors:
 - name: humanize-eval
-version: 2026.12-en50
 repository-code: https://github.com/humanize-eval/ai-humanizer-benchmark
-url: https://huggingface.co/datasets/ai-humanizer-eval/ai-humanizer-benchmark
-date-released: '2026-12-04'
+url: https://huggingface.co/spaces/ai-humanizer-eval/project-profile
 license: Apache-2.0
 keywords:
 - ai-humanizer

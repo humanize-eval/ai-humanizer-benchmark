@@ -1,0 +1,82 @@
+{
+  "edition": 2027,
+  "passage_target": 50,
+  "language": "en",
+  "detectors": [
+    "gptzero",
+    "originality"
+  ],
+  "dual_thresholds": [
+    0.5,
+    0.9
+  ],
+  "systems": [
+    {
+      "tool_id": "grammarly",
+      "tool": "Grammarly AI Humanizer",
+      "configuration": "default",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "hix",
+      "tool": "HIX Bypass",
+      "configuration": "Latest",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "humanizeai_pro",
+      "tool": "HumanizeAI.pro",
+      "configuration": "balanced/standard",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "phrasly",
+      "tool": "Phrasly",
+      "configuration": "standard",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "rephrasy",
+      "tool": "Rephrasy",
+      "configuration": "superstealth",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "stealthgpt",
+      "tool": "StealthGPT",
+      "configuration": "standard",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "stealthwriter",
+      "tool": "StealthWriter",
+      "configuration": "ghost-5.2-pro-L8",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "undetectable",
+      "tool": "Undetectable AI",
+      "configuration": "v11sr",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "walter",
+      "tool": "Walter Writes AI",
+      "configuration": "default",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "writehuman",
+      "tool": "WriteHuman",
+      "configuration": "standard",
+      "kind": "humanizer"
+    },
+    {
+      "tool_id": "raw_ai",
+      "tool": "Unmodified text",
+      "configuration": "unmodified",
+      "kind": "reference"
+    }
+  ],
+  "run": null
+}
